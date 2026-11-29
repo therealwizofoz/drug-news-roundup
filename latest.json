@@ -1,9 +1,27 @@
 {
- "date": "2026-11-28",
- "dateLabel": "Saturday, November 28, 2026",
- "window": "Past 24 hours, with search-index lag. Searches across US federal, local US, South American (Spanish-language) and military counter-narcotics sources surfaced no verifiable new items; results were either already logged or older. No SOUTHCOM strike newer than 27 October could be confirmed.",
+ "date": "2026-11-29",
+ "dateLabel": "Sunday, November 29, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: most federal, local US and South American results were already logged or older. No new SOUTHCOM strike could be independently confirmed.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 0,
- "sectionCounts": [],
- "stories": []
+ "storyCount": 1,
+ "sectionCounts": [
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "count": 1
+  }
+ ],
+ "stories": [
+  {
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Manitoba province-wide crackdown ends with hundreds charged and 57 kg of cocaine taken",
+   "summary": "Police in the Canadian province of Manitoba wrapped up a sweep across the province on 27 November 2026, laying charges against hundreds of people.",
+   "location": "Manitoba, Canada",
+   "quantity": "57 kg cocaine",
+   "arrests": "Hundreds charged",
+   "source": "CTV News Winnipeg",
+   "url": "https://www.ctvnews.ca/winnipeg/article/hundreds-charged-57-kilograms-of-cocaine-seized-in-province-wide-drug-sweep/"
+  }
+ ]
 }
