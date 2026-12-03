@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-03",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches returned nothing new and verifiably dated, and no new SOUTHCOM strike could be confirmed (latest found: 27 October 2026).",
+ "sections": [
+  {
+   "id": "federal",
+   "name": "National / Federal (US)",
+   "stories": []
+  },
+  {
+   "id": "local",
+   "name": "Local US Arrests",
+   "stories": []
+  },
+  {
+   "id": "south-america",
+   "name": "South America",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "stories": []
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
+   "stories": []
+  }
+ ]
+}
