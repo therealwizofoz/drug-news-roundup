@@ -1,9 +1,27 @@
 {
- "date": "2026-12-03",
- "dateLabel": "Thursday, December 3, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: searches returned nothing new and verifiably dated, and no new SOUTHCOM strike could be confirmed (latest found: 27 October 2026).",
+ "date": "2026-12-04",
+ "dateLabel": "Friday, December 4, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced only one new, verifiable item.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 0,
- "sectionCounts": [],
- "stories": []
+ "storyCount": 1,
+ "sectionCounts": [
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
+   "count": 1
+  }
+ ],
+ "stories": [
+  {
+   "section": "ongoing",
+   "sectionName": "Ongoing Stories with New Developments",
+   "headline": "First US boat strike in over a month: six killed on a Caribbean speedboat on 30 November",
+   "summary": "SOUTHCOM announced a lethal strike on 30 November 2026 against a go-fast boat on a Caribbean trafficking route, killing six people it labelled narco-terrorists.",
+   "location": "Caribbean Sea",
+   "quantity": "6 killed",
+   "arrests": "",
+   "source": "Fox News / USNI News",
+   "url": "https://foxnews.com/us/us-forces-hit-suspected-drug-running-speedboat-caribbean-killing-six-latest-strike"
+  }
+ ]
 }

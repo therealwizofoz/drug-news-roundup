@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-04",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced only one new, verifiable item.",
+ "sections": [
+  {
+   "id": "federal",
+   "name": "National / Federal (US)",
+   "stories": []
+  },
+  {
+   "id": "local",
+   "name": "Local US Arrests",
+   "stories": []
+  },
+  {
+   "id": "south-america",
+   "name": "South America",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "stories": []
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
+   "stories": [
+    {
+     "headline": "First US boat strike in over a month: six killed on a Caribbean speedboat on 30 November",
+     "body": "SOUTHCOM announced a lethal strike on 30 November 2026 against a go-fast boat on a Caribbean trafficking route, killing six people it labelled narco-terrorists. It did not say whether drugs were aboard or give a precise location. The last confirmed strike was the 27 October eastern Pacific attack; an AP tally then counted at least 240 deaths across more than 70 strikes, and an updated total was not found. Lawmakers, legal experts and rights groups continue to question the legal basis for lethal force outside a battlefield, while the administration describes an armed conflict with cartels.",
+     "url": "https://foxnews.com/us/us-forces-hit-suspected-drug-running-speedboat-caribbean-killing-six-latest-strike",
+     "location": "Caribbean Sea",
+     "quantity": "6 killed",
+     "source": "Fox News / USNI News"
+    }
+   ]
+  }
+ ]
+}
