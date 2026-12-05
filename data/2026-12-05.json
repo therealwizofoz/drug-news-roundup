@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-05",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced only two new, verifiable items.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "stories": [
+    {
+     "headline": "Vancouver police dismantle a fentanyl and MDMA stash network after nine-month Project Tyne probe",
+     "body": "Vancouver Police announced results of Project Tyne, in which searches of three Vancouver homes and one in Richmond turned up over 200 kg of drugs and precursor chemicals, including about 10 kg of fentanyl and 9 kg of MDMA. Six people were arrested, with roughly C$215,000 in cash seized; no charges had been laid yet. The searches took place in December 2025 and July 2026.",
+     "url": "https://www.thecanadareport.ca/vancouver-drug-seizure/",
+     "location": "Vancouver, Canada",
+     "quantity": "10 kg fentanyl, 9 kg MDMA",
+     "arrests": "6 arrested",
+     "source": "The Canada Report (VPD statement)",
+     "seizures": [{"drug": "fentanyl", "kg": 10, "place": "Canada"}, {"drug": "MDMA", "kg": 9, "place": "Canada"}]
+    },
+    {
+     "headline": "Gujarat anti-drug sweep: 141 arrested and nearly a tonne of narcotics seized in 48 hours",
+     "body": "Indian state officials said police in Gujarat registered 124 cases under the NDPS Act during a two-day statewide crackdown, seizing about 974 kg of narcotics and arresting 141 people. The state's deputy chief minister also said 23 illegal properties were demolished. A breakdown by drug was not available.",
+     "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-seizes-974-kg-narcotics-arrests-141-in-48-hour-anti-drug-crackdown",
+     "location": "Gujarat, India",
+     "quantity": "974 kg narcotics",
+     "arrests": "141 arrested",
+     "source": "The Hawk"
+    }
+   ]
+  },
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}

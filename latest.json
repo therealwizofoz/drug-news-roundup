@@ -1,27 +1,38 @@
 {
- "date": "2026-12-04",
- "dateLabel": "Friday, December 4, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced only one new, verifiable item.",
+ "date": "2026-12-05",
+ "dateLabel": "Saturday, December 5, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced only two new, verifiable items.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 1,
+ "storyCount": 2,
  "sectionCounts": [
   {
-   "id": "ongoing",
-   "name": "Ongoing Stories with New Developments",
-   "count": 1
+   "id": "world",
+   "name": "Rest of World",
+   "count": 2
   }
  ],
  "stories": [
   {
-   "section": "ongoing",
-   "sectionName": "Ongoing Stories with New Developments",
-   "headline": "First US boat strike in over a month: six killed on a Caribbean speedboat on 30 November",
-   "summary": "SOUTHCOM announced a lethal strike on 30 November 2026 against a go-fast boat on a Caribbean trafficking route, killing six people it labelled narco-terrorists.",
-   "location": "Caribbean Sea",
-   "quantity": "6 killed",
-   "arrests": "",
-   "source": "Fox News / USNI News",
-   "url": "https://foxnews.com/us/us-forces-hit-suspected-drug-running-speedboat-caribbean-killing-six-latest-strike"
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Vancouver police dismantle a fentanyl and MDMA stash network after nine-month Project Tyne probe",
+   "summary": "Vancouver Police announced results of Project Tyne, in which searches of three Vancouver homes and one in Richmond turned up over 200 kg of drugs and precursor chemicals…",
+   "location": "Vancouver, Canada",
+   "quantity": "10 kg fentanyl, 9 kg MDMA",
+   "arrests": "6 arrested",
+   "source": "The Canada Report (VPD statement)",
+   "url": "https://www.thecanadareport.ca/vancouver-drug-seizure/"
+  },
+  {
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Gujarat anti-drug sweep: 141 arrested and nearly a tonne of narcotics seized in 48 hours",
+   "summary": "Indian state officials said police in Gujarat registered 124 cases under the NDPS Act during a two-day statewide crackdown, seizing about 974 kg of narcotics and arresting 141…",
+   "location": "Gujarat, India",
+   "quantity": "974 kg narcotics",
+   "arrests": "141 arrested",
+   "source": "The Hawk",
+   "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-seizes-974-kg-narcotics-arrests-141-in-48-hour-anti-drug-crackdown"
   }
  ]
 }
