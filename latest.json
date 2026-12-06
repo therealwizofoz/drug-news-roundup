@@ -1,38 +1,27 @@
 {
- "date": "2026-12-05",
- "dateLabel": "Saturday, December 5, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced only two new, verifiable items.",
+ "date": "2026-12-06",
+ "dateLabel": "Sunday, December 6, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced one new, verifiable item.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 2,
+ "storyCount": 1,
  "sectionCounts": [
   {
-   "id": "world",
-   "name": "Rest of World",
-   "count": 2
+   "id": "federal",
+   "name": "National / Federal (US)",
+   "count": 1
   }
  ],
  "stories": [
   {
-   "section": "world",
-   "sectionName": "Rest of World",
-   "headline": "Vancouver police dismantle a fentanyl and MDMA stash network after nine-month Project Tyne probe",
-   "summary": "Vancouver Police announced results of Project Tyne, in which searches of three Vancouver homes and one in Richmond turned up over 200 kg of drugs and precursor chemicals…",
-   "location": "Vancouver, Canada",
-   "quantity": "10 kg fentanyl, 9 kg MDMA",
-   "arrests": "6 arrested",
-   "source": "The Canada Report (VPD statement)",
-   "url": "https://www.thecanadareport.ca/vancouver-drug-seizure/"
-  },
-  {
-   "section": "world",
-   "sectionName": "Rest of World",
-   "headline": "Gujarat anti-drug sweep: 141 arrested and nearly a tonne of narcotics seized in 48 hours",
-   "summary": "Indian state officials said police in Gujarat registered 124 cases under the NDPS Act during a two-day statewide crackdown, seizing about 974 kg of narcotics and arresting 141…",
-   "location": "Gujarat, India",
-   "quantity": "974 kg narcotics",
-   "arrests": "141 arrested",
-   "source": "The Hawk",
-   "url": "https://www.thehawk.in/news/states-and-uts/gujarat/gujarat-seizes-974-kg-narcotics-arrests-141-in-48-hour-anti-drug-crackdown"
+   "section": "federal",
+   "sectionName": "National / Federal (US)",
+   "headline": "Coast Guard cutter Mohawk lands over 19,000 pounds of cocaine from two Eastern Pacific go-fast boats",
+   "summary": "The Coast Guard said the Key West-based cutter Mohawk stopped two suspected smuggling boats between 27 and 30 November under Operation Pacific Viper.",
+   "location": "Eastern Pacific",
+   "quantity": "19,000+ lb cocaine",
+   "arrests": "6 detained",
+   "source": "Stars and Stripes (USCG)",
+   "url": "https://www.stripes.com/branches/coast_guard/2026-12-04/coast-guard-cutter-mohawk-seizures-cocaine-23661628.html"
   }
  ]
 }

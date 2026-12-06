@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-06",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced one new, verifiable item.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": [
+   {
+    "headline": "Coast Guard cutter Mohawk lands over 19,000 pounds of cocaine from two Eastern Pacific go-fast boats",
+    "body": "The Coast Guard said the Key West-based cutter Mohawk stopped two suspected smuggling boats between 27 and 30 November under Operation Pacific Viper. The first boat was sunk after disabling fire and the second was intercepted on 30 November; six Colombian nationals, three per boat, were detained. The haul was valued at over $144.5 million.",
+    "url": "https://www.stripes.com/branches/coast_guard/2026-12-04/coast-guard-cutter-mohawk-seizures-cocaine-23661628.html",
+    "location": "Eastern Pacific",
+    "quantity": "19,000+ lb cocaine",
+    "arrests": "6 detained",
+    "source": "Stars and Stripes (USCG)"
+   }
+  ]},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": []},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}
