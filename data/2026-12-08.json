@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-08",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced one new, verifiable item.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": [
+   {
+    "headline": "New Zealand's Operation Modal: 156 kg of Ecuadorian cocaine and 11 arrests in a Comanchero-linked importation case",
+    "body": "Police say cocaine that entered through the Port of Tauranga from Ecuador was seized, and a separate alleged plan to bring in 1.4 tonnes was uncovered. Sixteen warrants were executed across Auckland, the Bay of Plenty and Porirua, producing 11 arrests and 33 charges, plus 1 kg of methamphetamine and a sawn-off shotgun. Some suspects are also accused of break-ins at Auckland's MetroPort while trying to retrieve part of the load. Announced 4 December.",
+    "url": "https://www.police.govt.nz/node/87318",
+    "location": "Auckland / Tauranga, New Zealand",
+    "quantity": "156 kg cocaine",
+    "arrests": "11 arrested",
+    "source": "New Zealand Police",
+    "seizures": [{"drug": "cocaine", "kg": 156, "place": "New Zealand"}, {"drug": "methamphetamine", "kg": 1, "place": "New Zealand"}]
+   }
+  ]},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}
