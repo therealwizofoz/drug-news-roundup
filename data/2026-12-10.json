@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-10",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced one new, verifiable item.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": []},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": [
+   {
+    "headline": "US boat-strike campaign resumes: two killed in the Caribbean on 6 December, with the toll now past 250",
+    "body": "US Southern Command said forces under Joint Task Force Western Hemisphere hit an alleged drug vessel in the Caribbean on 6 December, killing two; it was the first strike of the month. The military has acknowledged at least 74 lethal boat strikes since September 2025, with reported deaths above 250, and no evidence has been released that the boats carried drugs. UN experts and rights groups call the killings unlawful, and the ACLU and victims' families have filed court and regional-commission challenges.",
+    "url": "https://aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two",
+    "location": "Caribbean Sea",
+    "quantity": "2 killed",
+    "source": "Al Jazeera"
+   }
+  ]}
+ ]
+}
