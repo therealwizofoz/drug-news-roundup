@@ -1,20 +1,78 @@
 {
  "date": "2026-12-10",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced one new, verifiable item.",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin; South America and US sections had no verifiable new items.",
  "sections": [
-  {"id": "federal", "name": "National / Federal (US)", "stories": []},
-  {"id": "local", "name": "Local US Arrests", "stories": []},
-  {"id": "south-america", "name": "South America", "stories": []},
-  {"id": "world", "name": "Rest of World", "stories": []},
-  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": [
-   {
-    "headline": "US boat-strike campaign resumes: two killed in the Caribbean on 6 December, with the toll now past 250",
-    "body": "US Southern Command said forces under Joint Task Force Western Hemisphere hit an alleged drug vessel in the Caribbean on 6 December, killing two; it was the first strike of the month. The military has acknowledged at least 74 lethal boat strikes since September 2025, with reported deaths above 250, and no evidence has been released that the boats carried drugs. UN experts and rights groups call the killings unlawful, and the ACLU and victims' families have filed court and regional-commission challenges.",
-    "url": "https://aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two",
-    "location": "Caribbean Sea",
-    "quantity": "2 killed",
-    "source": "Al Jazeera"
-   }
-  ]}
+  {
+   "id": "federal",
+   "name": "National / Federal (US)",
+   "stories": []
+  },
+  {
+   "id": "local",
+   "name": "Local US Arrests",
+   "stories": []
+  },
+  {
+   "id": "south-america",
+   "name": "South America",
+   "stories": []
+  },
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "stories": [
+    {
+     "headline": "Irish gardaí and Revenue take 46 kg of cocaine and 309 kg of cannabis in Laois, three men held",
+     "body": "Gardaí working with Revenue officers recovered about 46 kg of suspected cocaine and 309 kg of herbal cannabis in County Laois, with a combined value put at over €8.9 million. Three men, two in their 30s and one in his 50s, were arrested and remain in custody while inquiries continue.",
+     "url": "https://www.ireland-live.ie/midlands/laois-live/update-three-arrested-over-nearly-eur9-million-laois-drug-haul-9495558",
+     "quantity": "46 kg cocaine, 309 kg cannabis",
+     "location": "Laois, Ireland",
+     "arrests": "3 arrested",
+     "source": "Ireland Live",
+     "seizures": [
+      {
+       "drug": "cocaine",
+       "kg": 46,
+       "place": "Ireland"
+      },
+      {
+       "drug": "cannabis",
+       "kg": 309,
+       "place": "Ireland"
+      }
+     ]
+    },
+    {
+     "headline": "Saskatchewan border probe ends in 423 kg cocaine seizure, the province's largest, and a Medicine Hat man charged",
+     "body": "A border-related investigation led RCMP to roughly 423 kg of suspected cocaine, which police describe as the biggest cocaine seizure in Saskatchewan history. A 30-year-old man from Medicine Hat, Alberta, was charged with drug trafficking.",
+     "url": "https://www.cbc.ca/news/canada/saskatchewan/huge-cocaine-bust-border-9.7451836",
+     "quantity": "423 kg cocaine",
+     "location": "Saskatchewan, Canada",
+     "arrests": "1 charged",
+     "source": "CBC News",
+     "seizures": [
+      {
+       "drug": "cocaine",
+       "kg": 423,
+       "place": "Canada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
+   "stories": [
+    {
+     "headline": "US boat-strike campaign resumes: two killed in the Caribbean on 6 December, with the toll now past 250",
+     "body": "US Southern Command said forces under Joint Task Force Western Hemisphere hit an alleged drug vessel in the Caribbean on 6 December, killing two; it was the first strike of the month. The military has acknowledged at least 74 lethal boat strikes since September 2025, with reported deaths above 250, and no evidence has been released that the boats carried drugs. UN experts and rights groups call the killings unlawful, and the ACLU and victims' families have filed court and regional-commission challenges.",
+     "url": "https://aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two",
+     "location": "Caribbean Sea",
+     "quantity": "2 killed",
+     "source": "Al Jazeera"
+    }
+   ]
+  }
  ]
 }
