@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-11",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin; the US federal, local and ongoing sections had no verifiable new items.",
+ "sections": [
+  {
+   "id": "federal",
+   "name": "National / Federal (US)",
+   "stories": []
+  },
+  {
+   "id": "local",
+   "name": "Local US Arrests",
+   "stories": []
+  },
+  {
+   "id": "south-america",
+   "name": "South America",
+   "stories": [
+    {
+     "headline": "Ecuadorian Navy and US Coast Guard intercept about 2.1 tonnes of drugs at sea, three Ecuadorians detained",
+     "body": "Ecuador's Defense Ministry said a joint operation with the US Coast Guard on 3 December recovered 83 sacks weighing roughly 2,098 kg on the high seas. Three Ecuadorians were detained and were to be handed to Ecuadorian coast guard units and taken to Manta; the reporting did not name the substance.",
+     "url": "https://www.primicias.ec/sucesos/incautacion-toneladas-droga-ecuador-estados-unidos-altamar-3diciembre-138582/",
+     "quantity": "2,098 kg drugs",
+     "location": "High seas off Ecuador",
+     "arrests": "3 detained",
+     "source": "Primicias"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "stories": [
+    {
+     "headline": "Costa Rica logs its biggest one-day haul: 14.5 tonnes, mostly marijuana, off the Pacific coast",
+     "body": "Costa Rican coast guard officers, helped by the Colombian navy and the DEA, stopped three speedboats on Sunday 7 December carrying 14.5 tonnes of drugs, including about half a tonne of cocaine. Eleven people were arrested: six Colombians, three Nicaraguans and two Costa Ricans.",
+     "url": "https://cbsnews.com/news/costa-rica-record-drug-seizure-pacific-coast-us-help",
+     "quantity": "14.5 t drugs incl. 0.5 t cocaine",
+     "location": "Pacific coast, Costa Rica",
+     "arrests": "11 arrested",
+     "source": "CBS News / AFP",
+     "seizures": [
+      {
+       "drug": "cocaine",
+       "kg": 500,
+       "place": "Costa Rica"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
+   "stories": []
+  }
+ ]
+}
