@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-12",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin; only one new verifiable item was found.",
+ "sections": [
+  {
+   "id": "federal",
+   "name": "National / Federal (US)",
+   "stories": []
+  },
+  {
+   "id": "local",
+   "name": "Local US Arrests",
+   "stories": []
+  },
+  {
+   "id": "south-america",
+   "name": "South America",
+   "stories": [
+    {
+     "headline": "Ecuador police break up a banana-export cocaine ring: 8 tonnes and 16 suspects, with shipments loaded in containers of four exporters",
+     "body": "Ecuador's national police, with Interior Minister John Reimberg confirming details on 9 December, reported the seizure of about eight tonnes of cocaine hidden in banana cargoes bound for Europe and the arrest of 16 suspects. Authorities say the group, allegedly linked to Colombia's Clan del Golfo, used a 'gancho ciego' infiltration tactic against four exporters, one belonging to the family business of President Noboa's father; Noboa denies any links to illegal activity.",
+     "url": "https://www.noticiasrcn.com/internacional/desarticulan-red-que-pretendia-traficar-droga-en-contenedores-de-empresa-familiar-del-presidente-ecuatoriano-daniel-noboa-1090150",
+     "quantity": "8 t cocaine",
+     "location": "Ecuador",
+     "arrests": "16 arrested",
+     "source": "Noticias RCN",
+     "seizures": [
+      {
+       "drug": "cocaine",
+       "kg": 8000,
+       "place": "Ecuador"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "stories": []
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
+   "stories": []
+  }
+ ]
+}

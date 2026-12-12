@@ -1,18 +1,13 @@
 {
- "date": "2026-12-11",
- "dateLabel": "Friday, December 11, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin; the US federal, local and ongoing sections had no verifiable new items.",
+ "date": "2026-12-12",
+ "dateLabel": "Saturday, December 12, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin; only one new verifiable item was found.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 2,
+ "storyCount": 1,
  "sectionCounts": [
   {
    "id": "south-america",
    "name": "South America",
-   "count": 1
-  },
-  {
-   "id": "world",
-   "name": "Rest of World",
    "count": 1
   }
  ],
@@ -20,24 +15,13 @@
   {
    "section": "south-america",
    "sectionName": "South America",
-   "headline": "Ecuadorian Navy and US Coast Guard intercept about 2.1 tonnes of drugs at sea, three Ecuadorians detained",
-   "summary": "Ecuador's Defense Ministry said a joint operation with the US Coast Guard on 3 December recovered 83 sacks weighing roughly 2,098 kg on the high seas.",
-   "location": "High seas off Ecuador",
-   "quantity": "2,098 kg drugs",
-   "arrests": "3 detained",
-   "source": "Primicias",
-   "url": "https://www.primicias.ec/sucesos/incautacion-toneladas-droga-ecuador-estados-unidos-altamar-3diciembre-138582/"
-  },
-  {
-   "section": "world",
-   "sectionName": "Rest of World",
-   "headline": "Costa Rica logs its biggest one-day haul: 14.5 tonnes, mostly marijuana, off the Pacific coast",
-   "summary": "Costa Rican coast guard officers, helped by the Colombian navy and the DEA, stopped three speedboats on Sunday 7 December carrying 14.5 tonnes of drugs, including about half a…",
-   "location": "Pacific coast, Costa Rica",
-   "quantity": "14.5 t drugs incl. 0.5 t cocaine",
-   "arrests": "11 arrested",
-   "source": "CBS News / AFP",
-   "url": "https://cbsnews.com/news/costa-rica-record-drug-seizure-pacific-coast-us-help"
+   "headline": "Ecuador police break up a banana-export cocaine ring: 8 tonnes and 16 suspects, with shipments loaded in containers of four exporters",
+   "summary": "Ecuador's national police, with Interior Minister John Reimberg confirming details on 9 December, reported the seizure of about eight tonnes of cocaine hidden in banana cargoes…",
+   "location": "Ecuador",
+   "quantity": "8 t cocaine",
+   "arrests": "16 arrested",
+   "source": "Noticias RCN",
+   "url": "https://www.noticiasrcn.com/internacional/desarticulan-red-que-pretendia-traficar-droga-en-contenedores-de-empresa-familiar-del-presidente-ecuatoriano-daniel-noboa-1090150"
   }
  ]
 }
