@@ -1,13 +1,18 @@
 {
- "date": "2026-12-12",
- "dateLabel": "Saturday, December 12, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin; only one new verifiable item was found.",
+ "date": "2026-12-13",
+ "dateLabel": "Sunday, December 13, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin; only two new verifiable items were found.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 1,
+ "storyCount": 2,
  "sectionCounts": [
   {
    "id": "south-america",
    "name": "South America",
+   "count": 1
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
    "count": 1
   }
  ],
@@ -15,13 +20,24 @@
   {
    "section": "south-america",
    "sectionName": "South America",
-   "headline": "Ecuador police break up a banana-export cocaine ring: 8 tonnes and 16 suspects, with shipments loaded in containers of four exporters",
-   "summary": "Ecuador's national police, with Interior Minister John Reimberg confirming details on 9 December, reported the seizure of about eight tonnes of cocaine hidden in banana cargoes…",
-   "location": "Ecuador",
-   "quantity": "8 t cocaine",
-   "arrests": "16 arrested",
-   "source": "Noticias RCN",
-   "url": "https://www.noticiasrcn.com/internacional/desarticulan-red-que-pretendia-traficar-droga-en-contenedores-de-empresa-familiar-del-presidente-ecuatoriano-daniel-noboa-1090150"
+   "headline": "Venezuela intercepts a fishing boat carrying roughly 3.9 tonnes of suspected cocaine near La Tortuga, ten held",
+   "summary": "Venezuela's Interior Ministry said the haul was found around 8 December on a fishing vessel about six nautical miles from La Tortuga Island, packed in 120 bundles.",
+   "location": "La Tortuga, Venezuela",
+   "quantity": "3.9 t cocaine",
+   "arrests": "10 arrested",
+   "source": "teleSUR",
+   "url": "https://www.telesurtv.net/venezuela-incauta-3800-kg-cocaina-mar-caribe/"
+  },
+  {
+   "section": "ongoing",
+   "sectionName": "Ongoing Stories with New Developments",
+   "headline": "Second US boat strike in a week: two killed in the eastern Pacific on 11 December, toll at least 250",
+   "summary": "The US military said it destroyed a small vessel it accused of smuggling drugs in the eastern Pacific, killing two people; it offered no evidence of drugs aboard.",
+   "location": "Eastern Pacific",
+   "quantity": "2 killed",
+   "arrests": "",
+   "source": "OPB",
+   "url": "https://www.opb.org/article/2026/12/11/latest-us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-eastern-pacific-kills-2-people/"
   }
  ]
 }

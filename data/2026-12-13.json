@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-13",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin; only two new verifiable items were found.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": [
+   {
+    "headline": "Venezuela intercepts a fishing boat carrying roughly 3.9 tonnes of suspected cocaine near La Tortuga, ten held",
+    "body": "Venezuela's Interior Ministry said the haul was found around 8 December on a fishing vessel about six nautical miles from La Tortuga Island, packed in 120 bundles. Nine crew members were detained at sea and the boat's owner was arrested in Cumaná; officials credited intelligence sharing with the United States and France.",
+    "url": "https://www.telesurtv.net/venezuela-incauta-3800-kg-cocaina-mar-caribe/",
+    "quantity": "3.9 t cocaine",
+    "location": "La Tortuga, Venezuela",
+    "arrests": "10 arrested",
+    "source": "teleSUR",
+    "seizures": [{"drug": "cocaine", "kg": 3895, "place": "Venezuela"}]
+   }
+  ]},
+  {"id": "world", "name": "Rest of World", "stories": []},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": [
+   {
+    "headline": "Second US boat strike in a week: two killed in the eastern Pacific on 11 December, toll at least 250",
+    "body": "The US military said it destroyed a small vessel it accused of smuggling drugs in the eastern Pacific, killing two people; it offered no evidence of drugs aboard. A Caribbean strike days earlier also killed two. Critics, including some Democratic lawmakers and legal scholars, call the campaign extrajudicial killing, and two lawsuits have been filed, one by surviving Ecuadorian fishermen and one by families of two Trinidadians killed.",
+    "url": "https://www.opb.org/article/2026/12/11/latest-us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-eastern-pacific-kills-2-people/",
+    "quantity": "2 killed",
+    "location": "Eastern Pacific",
+    "source": "OPB"
+   }
+  ]}
+ ]
+}
