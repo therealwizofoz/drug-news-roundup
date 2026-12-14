@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-14",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin; only two new verifiable items were found, both outside the US and South America.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": [
+   {
+    "headline": "Delhi crime branch breaks an MDMA ring after a New Zealand-bound parcel is intercepted, with a clandestine lab raided",
+    "body": "Delhi Police said a week-long operation spanning Delhi, Mumbai and Gurugram began with a courier parcel for New Zealand whose contents were concealed in hollowed-out metal pistons, and led to four arrests, three of them foreign nationals. A 7 December raid on a lab in Chander Vihar recovered about 13 kg of processed MDMA/amphetamine plus roughly 500 kg of semi-processed material and precursors; police call it India's largest MDMA recovery.",
+    "url": "https://tribuneindia.com/news/delhi/delhi-cops-seize-drugs-worth-1628-cr-in-10-day-crackdown",
+    "quantity": "13 kg MDMA, ~500 kg precursors",
+    "location": "Delhi, India",
+    "arrests": "4 arrested",
+    "source": "The Tribune",
+    "seizures": [{"drug": "MDMA", "kg": 13.163, "place": "India"}]
+   },
+   {
+    "headline": "Malaysian police trace a Golden Triangle supply chain through Port Klang to Sabah after a 460 kg haul in Kota Kinabalu",
+    "body": "Police said raids around Kota Kinabalu between 17 and 27 November turned up more than 459 kg of narcotics valued above RM26.7 million and led to two arrests. Investigators say the consignment moved from the Golden Triangle through Thailand and Port Klang, was hidden inside household goods such as ovens and chopping boards, and was meant mainly for Indonesia and the Philippines.",
+    "url": "https://thestar.com.my/news/nation/2026/12/11/police-seize-rm267mil-in-drugs-arrest-two-in-kota-kinabalu-raids",
+    "quantity": "~460 kg narcotics",
+    "location": "Kota Kinabalu, Malaysia",
+    "arrests": "2 arrested",
+    "source": "The Star"
+   }
+  ]},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}

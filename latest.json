@@ -1,43 +1,38 @@
 {
- "date": "2026-12-13",
- "dateLabel": "Sunday, December 13, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin; only two new verifiable items were found.",
+ "date": "2026-12-14",
+ "dateLabel": "Monday, December 14, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin; only two new verifiable items were found, both outside the US and South America.",
  "siteUrl": "https://www.drugnewsroundup.com/",
  "storyCount": 2,
  "sectionCounts": [
   {
-   "id": "south-america",
-   "name": "South America",
-   "count": 1
-  },
-  {
-   "id": "ongoing",
-   "name": "Ongoing Stories with New Developments",
-   "count": 1
+   "id": "world",
+   "name": "Rest of World",
+   "count": 2
   }
  ],
  "stories": [
   {
-   "section": "south-america",
-   "sectionName": "South America",
-   "headline": "Venezuela intercepts a fishing boat carrying roughly 3.9 tonnes of suspected cocaine near La Tortuga, ten held",
-   "summary": "Venezuela's Interior Ministry said the haul was found around 8 December on a fishing vessel about six nautical miles from La Tortuga Island, packed in 120 bundles.",
-   "location": "La Tortuga, Venezuela",
-   "quantity": "3.9 t cocaine",
-   "arrests": "10 arrested",
-   "source": "teleSUR",
-   "url": "https://www.telesurtv.net/venezuela-incauta-3800-kg-cocaina-mar-caribe/"
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Delhi crime branch breaks an MDMA ring after a New Zealand-bound parcel is intercepted, with a clandestine lab raided",
+   "summary": "Delhi Police said a week-long operation spanning Delhi, Mumbai and Gurugram began with a courier parcel for New Zealand whose contents were concealed in hollowed-out metal…",
+   "location": "Delhi, India",
+   "quantity": "13 kg MDMA, ~500 kg precursors",
+   "arrests": "4 arrested",
+   "source": "The Tribune",
+   "url": "https://tribuneindia.com/news/delhi/delhi-cops-seize-drugs-worth-1628-cr-in-10-day-crackdown"
   },
   {
-   "section": "ongoing",
-   "sectionName": "Ongoing Stories with New Developments",
-   "headline": "Second US boat strike in a week: two killed in the eastern Pacific on 11 December, toll at least 250",
-   "summary": "The US military said it destroyed a small vessel it accused of smuggling drugs in the eastern Pacific, killing two people; it offered no evidence of drugs aboard.",
-   "location": "Eastern Pacific",
-   "quantity": "2 killed",
-   "arrests": "",
-   "source": "OPB",
-   "url": "https://www.opb.org/article/2026/12/11/latest-us-military-strike-on-a-boat-accused-of-smuggling-drugs-in-the-eastern-pacific-kills-2-people/"
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Malaysian police trace a Golden Triangle supply chain through Port Klang to Sabah after a 460 kg haul in Kota Kinabalu",
+   "summary": "Police said raids around Kota Kinabalu between 17 and 27 November turned up more than 459 kg of narcotics valued above RM26.7 million and led to two arrests.",
+   "location": "Kota Kinabalu, Malaysia",
+   "quantity": "~460 kg narcotics",
+   "arrests": "2 arrested",
+   "source": "The Star",
+   "url": "https://thestar.com.my/news/nation/2026/12/11/police-seize-rm267mil-in-drugs-arrest-two-in-kota-kinabalu-raids"
   }
  ]
 }
