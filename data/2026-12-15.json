@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-15",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: several federal and Florida pages returned HTTP 403, and searches found no new verifiable South America or federal items.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": [
+   {
+    "headline": "Florida attorney general and Osceola sheriff announce 35 arrests in a Kissimmee fentanyl network with 32 guns and $301,000 in cash",
+    "body": "Raids carried out on 4 November across Kissimmee, followed by further arrests, produced 35 suspects in a case that began with undercover fentanyl purchases; the drug was sold from motels and a home. Investigators report about 1.9 kg of fentanyl, 876 g of cocaine and crack, 686 g of marijuana, plus smaller amounts of MDMA and methamphetamine, 32 firearms, seven vehicles and roughly $301,000 in cash.",
+    "url": "https://www.yahoo.com/news/us/articles/35-arrested-florida-fentanyl-trafficking-205223568.html",
+    "quantity": "1.9 kg fentanyl, 876 g cocaine",
+    "location": "Kissimmee, Florida",
+    "arrests": "35 arrested",
+    "source": "Yahoo News / SNN",
+    "seizures": [
+     {"drug": "fentanyl", "kg": 1.911, "place": "Florida"},
+     {"drug": "cocaine", "kg": 0.876, "place": "Florida"},
+     {"drug": "cannabis", "kg": 0.686, "place": "Florida"},
+     {"drug": "methamphetamine", "kg": 0.027, "place": "Florida"},
+     {"drug": "MDMA", "kg": 0.058, "place": "Florida"}
+    ]
+   }
+  ]},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": []},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}
