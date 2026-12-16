@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-16",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced few verifiable new items, and no new South America, federal or boat-strike developments were found.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": [
+   {
+    "headline": "Australian police find 400 kg of cocaine in 14 bales hidden in a bulk carrier's walls off Gladstone; three charged",
+    "body": "Australian Federal Police and Queensland Police boarded the ship on 3 December after a tip-off led to arrests at a Gladstone boat ramp on 1 December. Officers recovered more than 400 kg of cocaine from cavities in the vessel, with a street value above A$50 million reported. Three people, including a Philippine national, face conspiracy-to-import charges and further arrests have not been ruled out.",
+    "url": "https://khanlist.com/story/breaking-police-seize-400kg-of-cocaine-found-stowed-in-82ddc98d",
+    "quantity": "400 kg cocaine",
+    "location": "Gladstone, Queensland, Australia",
+    "arrests": "3 charged",
+    "source": "Khanlist",
+    "seizures": [{"drug": "cocaine", "kg": 400, "place": "Australia"}]
+   }
+  ]},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}

@@ -1,27 +1,27 @@
 {
- "date": "2026-12-15",
- "dateLabel": "Tuesday, December 15, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: several federal and Florida pages returned HTTP 403, and searches found no new verifiable South America or federal items.",
+ "date": "2026-12-16",
+ "dateLabel": "Wednesday, December 16, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced few verifiable new items, and no new South America, federal or boat-strike developments were found.",
  "siteUrl": "https://www.drugnewsroundup.com/",
  "storyCount": 1,
  "sectionCounts": [
   {
-   "id": "local",
-   "name": "Local US Arrests",
+   "id": "world",
+   "name": "Rest of World",
    "count": 1
   }
  ],
  "stories": [
   {
-   "section": "local",
-   "sectionName": "Local US Arrests",
-   "headline": "Florida attorney general and Osceola sheriff announce 35 arrests in a Kissimmee fentanyl network with 32 guns and $301,000 in cash",
-   "summary": "Raids carried out on 4 November across Kissimmee, followed by further arrests, produced 35 suspects in a case that began with undercover fentanyl purchases; the drug was sold from…",
-   "location": "Kissimmee, Florida",
-   "quantity": "1.9 kg fentanyl, 876 g cocaine",
-   "arrests": "35 arrested",
-   "source": "Yahoo News / SNN",
-   "url": "https://www.yahoo.com/news/us/articles/35-arrested-florida-fentanyl-trafficking-205223568.html"
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Australian police find 400 kg of cocaine in 14 bales hidden in a bulk carrier's walls off Gladstone; three charged",
+   "summary": "Australian Federal Police and Queensland Police boarded the ship on 3 December after a tip-off led to arrests at a Gladstone boat ramp on 1 December.",
+   "location": "Gladstone, Queensland, Australia",
+   "quantity": "400 kg cocaine",
+   "arrests": "3 charged",
+   "source": "Khanlist",
+   "url": "https://khanlist.com/story/breaking-police-seize-400kg-of-cocaine-found-stowed-in-82ddc98d"
   }
  ]
 }
