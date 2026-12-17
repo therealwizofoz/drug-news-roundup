@@ -1,27 +1,27 @@
 {
- "date": "2026-12-16",
- "dateLabel": "Wednesday, December 16, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced few verifiable new items, and no new South America, federal or boat-strike developments were found.",
+ "date": "2026-12-17",
+ "dateLabel": "Thursday, December 17, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: only one new verifiable item surfaced; no new federal, local US or boat-strike developments were found.",
  "siteUrl": "https://www.drugnewsroundup.com/",
  "storyCount": 1,
  "sectionCounts": [
   {
-   "id": "world",
-   "name": "Rest of World",
+   "id": "south-america",
+   "name": "South America",
    "count": 1
   }
  ],
  "stories": [
   {
-   "section": "world",
-   "sectionName": "Rest of World",
-   "headline": "Australian police find 400 kg of cocaine in 14 bales hidden in a bulk carrier's walls off Gladstone; three charged",
-   "summary": "Australian Federal Police and Queensland Police boarded the ship on 3 December after a tip-off led to arrests at a Gladstone boat ramp on 1 December.",
-   "location": "Gladstone, Queensland, Australia",
-   "quantity": "400 kg cocaine",
-   "arrests": "3 charged",
-   "source": "Khanlist",
-   "url": "https://khanlist.com/story/breaking-police-seize-400kg-of-cocaine-found-stowed-in-82ddc98d"
+   "section": "south-america",
+   "sectionName": "South America",
+   "headline": "Colombia's first narco-submarine of 2026: 3.4 tonnes of cocaine seized in the Pacific, bound for Costa Rica",
+   "summary": "The Colombian Navy intercepted a semi-submersible carrying 3,402 kg of cocaine hydrochloride in 171 bundles, with a US maritime patrol aircraft supporting the operation.",
+   "location": "Pacific coast, Colombia",
+   "quantity": "3.4 t cocaine",
+   "arrests": "3 detained",
+   "source": "El País (Cali)",
+   "url": "https://www.elpais.com.co/judicial/golpe-al-narcotrafico-en-el-pacifico-colombiano-incautaron-semisumergible-con-cargamento-de-cocaina-reportan-capturas-1553.html"
   }
  ]
 }
