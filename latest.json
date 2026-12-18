@@ -1,27 +1,9 @@
 {
- "date": "2026-12-17",
- "dateLabel": "Thursday, December 17, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: only one new verifiable item surfaced; no new federal, local US or boat-strike developments were found.",
+ "date": "2026-12-18",
+ "dateLabel": "Friday, December 18, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: no new verifiable items surfaced beyond stories already published; no new boat-strike announcements were found after 11 December.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 1,
- "sectionCounts": [
-  {
-   "id": "south-america",
-   "name": "South America",
-   "count": 1
-  }
- ],
- "stories": [
-  {
-   "section": "south-america",
-   "sectionName": "South America",
-   "headline": "Colombia's first narco-submarine of 2026: 3.4 tonnes of cocaine seized in the Pacific, bound for Costa Rica",
-   "summary": "The Colombian Navy intercepted a semi-submersible carrying 3,402 kg of cocaine hydrochloride in 171 bundles, with a US maritime patrol aircraft supporting the operation.",
-   "location": "Pacific coast, Colombia",
-   "quantity": "3.4 t cocaine",
-   "arrests": "3 detained",
-   "source": "El País (Cali)",
-   "url": "https://www.elpais.com.co/judicial/golpe-al-narcotrafico-en-el-pacifico-colombiano-incautaron-semisumergible-con-cargamento-de-cocaina-reportan-capturas-1553.html"
-  }
- ]
+ "storyCount": 0,
+ "sectionCounts": [],
+ "stories": []
 }
