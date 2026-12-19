@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-19",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: no new verifiable items surfaced beyond stories already published; no new boat-strike announcements were found after 11 December.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": []},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}
