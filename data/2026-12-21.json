@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-21",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item; no new boat-strike announcements were found after 11 December.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": [
+   {"headline": "North Carolina sheriff and HSI take 255 lb of cocaine from a Hudson warehouse and a van, with alleged CJNG links",
+    "body": "On 15 December officers stopped a van in Union County carrying about 118 lb of cocaine concealed in food packaging, and a follow-up search of a warehouse in Hudson, Caldwell County, yielded roughly 139 lb more. Investigators say the site was used to repackage and distribute cocaine nationwide, and also took four vehicles and a gun reported stolen. The van's 40-year-old driver was named, but the report did not state any arrests or charges.",
+    "url": "https://www.wbtv.com/2026/12/17/historic-255-pound-cocaine-seizure-linked-caldwell-county-warehouse-sheriff-says/",
+    "quantity": "255 lb cocaine",
+    "location": "Caldwell County, North Carolina",
+    "source": "WBTV",
+    "seizures": [{"drug": "cocaine", "kg": 115.67, "place": "North Carolina"}]}
+  ]},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": []},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}

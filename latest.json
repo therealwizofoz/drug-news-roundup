@@ -1,9 +1,27 @@
 {
- "date": "2026-12-20",
- "dateLabel": "Sunday, December 20, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: searches surfaced no new verifiable items beyond stories already published, and no boat-strike announcements after 11 December.",
+ "date": "2026-12-21",
+ "dateLabel": "Monday, December 21, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item; no new boat-strike announcements were found after 11 December.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 0,
- "sectionCounts": [],
- "stories": []
+ "storyCount": 1,
+ "sectionCounts": [
+  {
+   "id": "local",
+   "name": "Local US Arrests",
+   "count": 1
+  }
+ ],
+ "stories": [
+  {
+   "section": "local",
+   "sectionName": "Local US Arrests",
+   "headline": "North Carolina sheriff and HSI take 255 lb of cocaine from a Hudson warehouse and a van, with alleged CJNG links",
+   "summary": "On 15 December officers stopped a van in Union County carrying about 118 lb of cocaine concealed in food packaging, and a follow-up search of a warehouse in Hudson, Caldwell…",
+   "location": "Caldwell County, North Carolina",
+   "quantity": "255 lb cocaine",
+   "arrests": "",
+   "source": "WBTV",
+   "url": "https://www.wbtv.com/2026/12/17/historic-255-pound-cocaine-seizure-linked-caldwell-county-warehouse-sheriff-says/"
+  }
+ ]
 }
