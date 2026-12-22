@@ -1,27 +1,43 @@
 {
- "date": "2026-12-21",
- "dateLabel": "Monday, December 21, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item; no new boat-strike announcements were found after 11 December.",
+ "date": "2026-12-22",
+ "dateLabel": "Tuesday, December 22, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: two new verifiable items.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 1,
+ "storyCount": 2,
  "sectionCounts": [
   {
-   "id": "local",
-   "name": "Local US Arrests",
+   "id": "world",
+   "name": "Rest of World",
+   "count": 1
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
    "count": 1
   }
  ],
  "stories": [
   {
-   "section": "local",
-   "sectionName": "Local US Arrests",
-   "headline": "North Carolina sheriff and HSI take 255 lb of cocaine from a Hudson warehouse and a van, with alleged CJNG links",
-   "summary": "On 15 December officers stopped a van in Union County carrying about 118 lb of cocaine concealed in food packaging, and a follow-up search of a warehouse in Hudson, Caldwell…",
-   "location": "Caldwell County, North Carolina",
-   "quantity": "255 lb cocaine",
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Trinidad police find 124 kg of cocaine in 111 packages inside a Freeport warehouse",
+   "summary": "Officers from a southern-division intelligence unit searched a warehouse in Freeport, west-central Trinidad, on Monday 14 December and recovered 111 packages of cocaine with an…",
+   "location": "Freeport, Trinidad and Tobago",
+   "quantity": "124 kg cocaine",
    "arrests": "",
-   "source": "WBTV",
-   "url": "https://www.wbtv.com/2026/12/17/historic-255-pound-cocaine-seizure-linked-caldwell-county-warehouse-sheriff-says/"
+   "source": "Jamaica Observer",
+   "url": "https://www.jamaicaobserver.com/2026/12/14/trinidad-police-seize-cocaine-valued-tt173-million-freeport/"
+  },
+  {
+   "section": "ongoing",
+   "sectionName": "Ongoing Stories with New Developments",
+   "headline": "US boat-strike campaign: three survive an eastern Pacific strike on 18 December, toll now at least 253",
+   "summary": "A US strike on an alleged smuggling vessel in the eastern Pacific on Friday 18 December left three people alive; a passing commercial ship, the Polar Chile, picked them up and…",
+   "location": "Eastern Pacific",
+   "quantity": "3 survivors; 253+ killed overall",
+   "arrests": "",
+   "source": "ABC7 / AP",
+   "url": "https://abc7.com/story/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel-eastern-pacific/20179591/"
   }
  ]
 }
