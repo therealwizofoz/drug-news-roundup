@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-23",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: two new verifiable items.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": [
+   {"headline": "Colombia-backed sweep hits cocaine loads in Ecuador, Guatemala and Rotterdam: about 4.9 tonnes and 26 detained",
+    "body": "A coordinated operation supported by Colombia's prosecutors and the DEA turned up 2,874 kg of cocaine in three Ecuadorian seizures (a boat in Chanduy, a vehicle in El Oro and a Santa Elena farm), 1,630 kg in three Guatemalan interdictions including a homemade semi-submersible and a load found with US Coast Guard intelligence, and 400 kg in a container at Rotterdam. Nineteen people were held in Ecuador and seven in Guatemala. The source does not give the operation dates.",
+    "url": "https://www.lafm.com.co/judicial/redada-internacional-la-policia-deja-25-personas-capturadas-5-toneladas-cocaina-incautada",
+    "quantity": "~4.9 t cocaine",
+    "location": "Ecuador, Guatemala, Netherlands",
+    "arrests": "26 detained",
+    "source": "La FM",
+    "seizures": [
+     {"drug": "cocaine", "kg": 2874, "place": "Ecuador"},
+     {"drug": "cocaine", "kg": 1630, "place": "Guatemala"},
+     {"drug": "cocaine", "kg": 400, "place": "Netherlands"}]}
+  ]},
+  {"id": "world", "name": "Rest of World", "stories": []},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": [
+   {"headline": "US boat-strike campaign: four more killed in the Caribbean on 19 December, toll reported at least 257",
+    "body": "US Southern Command said a strike on Saturday 19 December hit a go-fast vessel on what it called established trafficking routes in the Caribbean, killing four people it labelled narcoterrorists. Fox affiliates put the campaign's death toll at no fewer than 257, a figure that differs from other tallies. The report notes the administration's argument that the US is in an armed conflict with cartels; earlier coverage records legal scholars and lawmakers calling the strikes extrajudicial killings, and no evidence about the vessel's cargo was published.",
+    "url": "https://www.fox5ny.com/news/us-kills-four-alleged-narcoterrorists-strike-boat-spotted-caribbean-trafficking-route",
+    "quantity": "4 killed; 257+ overall",
+    "location": "Caribbean",
+    "source": "Fox 5 NY"}
+  ]}
+ ]
+}

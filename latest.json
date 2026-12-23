@@ -1,13 +1,13 @@
 {
- "date": "2026-12-22",
- "dateLabel": "Tuesday, December 22, 2026",
+ "date": "2026-12-23",
+ "dateLabel": "Wednesday, December 23, 2026",
  "window": "Past 24 hours, with search-index lag. Coverage was thin: two new verifiable items.",
  "siteUrl": "https://www.drugnewsroundup.com/",
  "storyCount": 2,
  "sectionCounts": [
   {
-   "id": "world",
-   "name": "Rest of World",
+   "id": "south-america",
+   "name": "South America",
    "count": 1
   },
   {
@@ -18,26 +18,26 @@
  ],
  "stories": [
   {
-   "section": "world",
-   "sectionName": "Rest of World",
-   "headline": "Trinidad police find 124 kg of cocaine in 111 packages inside a Freeport warehouse",
-   "summary": "Officers from a southern-division intelligence unit searched a warehouse in Freeport, west-central Trinidad, on Monday 14 December and recovered 111 packages of cocaine with an…",
-   "location": "Freeport, Trinidad and Tobago",
-   "quantity": "124 kg cocaine",
-   "arrests": "",
-   "source": "Jamaica Observer",
-   "url": "https://www.jamaicaobserver.com/2026/12/14/trinidad-police-seize-cocaine-valued-tt173-million-freeport/"
+   "section": "south-america",
+   "sectionName": "South America",
+   "headline": "Colombia-backed sweep hits cocaine loads in Ecuador, Guatemala and Rotterdam: about 4.9 tonnes and 26 detained",
+   "summary": "A coordinated operation supported by Colombia's prosecutors and the DEA turned up 2,874 kg of cocaine in three Ecuadorian seizures (a boat in Chanduy, a vehicle in El Oro and a…",
+   "location": "Ecuador, Guatemala, Netherlands",
+   "quantity": "~4.9 t cocaine",
+   "arrests": "26 detained",
+   "source": "La FM",
+   "url": "https://www.lafm.com.co/judicial/redada-internacional-la-policia-deja-25-personas-capturadas-5-toneladas-cocaina-incautada"
   },
   {
    "section": "ongoing",
    "sectionName": "Ongoing Stories with New Developments",
-   "headline": "US boat-strike campaign: three survive an eastern Pacific strike on 18 December, toll now at least 253",
-   "summary": "A US strike on an alleged smuggling vessel in the eastern Pacific on Friday 18 December left three people alive; a passing commercial ship, the Polar Chile, picked them up and…",
-   "location": "Eastern Pacific",
-   "quantity": "3 survivors; 253+ killed overall",
+   "headline": "US boat-strike campaign: four more killed in the Caribbean on 19 December, toll reported at least 257",
+   "summary": "US Southern Command said a strike on Saturday 19 December hit a go-fast vessel on what it called established trafficking routes in the Caribbean, killing four people it labelled…",
+   "location": "Caribbean",
+   "quantity": "4 killed; 257+ overall",
    "arrests": "",
-   "source": "ABC7 / AP",
-   "url": "https://abc7.com/story/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel-eastern-pacific/20179591/"
+   "source": "Fox 5 NY",
+   "url": "https://www.fox5ny.com/news/us-kills-four-alleged-narcoterrorists-strike-boat-spotted-caribbean-trafficking-route"
   }
  ]
 }
