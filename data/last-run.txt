@@ -1,1 +1,1 @@
-2026-12-23: 2 stories published (south-america 1, ongoing 1; federal, local, world empty). Thin coverage from search. Built successfully; push and live verification are handled by the workflow. No images used. Death-toll figures differ across outlets (253 vs 257); no seizures tallied for the strike.
+2026-12-24: 1 story published (world 1; all other sections empty). Search coverage was thin; a Fox strike report found was from Dec 2025 and excluded. Build succeeded; push/live verification is left to the workflow. Spain seizure counted as 2500 kg cocaine in the tally.

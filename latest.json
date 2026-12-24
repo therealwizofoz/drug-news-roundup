@@ -1,43 +1,27 @@
 {
- "date": "2026-12-23",
- "dateLabel": "Wednesday, December 23, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: two new verifiable items.",
+ "date": "2026-12-24",
+ "dateLabel": "Thursday, December 24, 2026",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 2,
+ "storyCount": 1,
  "sectionCounts": [
   {
-   "id": "south-america",
-   "name": "South America",
-   "count": 1
-  },
-  {
-   "id": "ongoing",
-   "name": "Ongoing Stories with New Developments",
+   "id": "world",
+   "name": "Rest of World",
    "count": 1
   }
  ],
  "stories": [
   {
-   "section": "south-america",
-   "sectionName": "South America",
-   "headline": "Colombia-backed sweep hits cocaine loads in Ecuador, Guatemala and Rotterdam: about 4.9 tonnes and 26 detained",
-   "summary": "A coordinated operation supported by Colombia's prosecutors and the DEA turned up 2,874 kg of cocaine in three Ecuadorian seizures (a boat in Chanduy, a vehicle in El Oro and a…",
-   "location": "Ecuador, Guatemala, Netherlands",
-   "quantity": "~4.9 t cocaine",
-   "arrests": "26 detained",
-   "source": "La FM",
-   "url": "https://www.lafm.com.co/judicial/redada-internacional-la-policia-deja-25-personas-capturadas-5-toneladas-cocaina-incautada"
-  },
-  {
-   "section": "ongoing",
-   "sectionName": "Ongoing Stories with New Developments",
-   "headline": "US boat-strike campaign: four more killed in the Caribbean on 19 December, toll reported at least 257",
-   "summary": "US Southern Command said a strike on Saturday 19 December hit a go-fast vessel on what it called established trafficking routes in the Caribbean, killing four people it labelled…",
-   "location": "Caribbean",
-   "quantity": "4 killed; 257+ overall",
-   "arrests": "",
-   "source": "Fox 5 NY",
-   "url": "https://www.fox5ny.com/news/us-kills-four-alleged-narcoterrorists-strike-boat-spotted-caribbean-trafficking-route"
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Spain's Guardia Civil and HSI dismantle a Dubai-run network over 2.5 tonnes of cocaine in two containers from Costa Rica",
+   "summary": "Spanish investigators say about 2.5 tonnes of cocaine were found in two shipping containers that left Costa Rica's Moín port.",
+   "location": "Spain",
+   "quantity": "~2.5 t cocaine",
+   "arrests": "6 detained",
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/mundo/2026/12/21/incautan-en-espana-25-toneladas-de-cocaina-procedente-de-sudamerica-un-colombiano-fue-arrestado/"
   }
  ]
 }

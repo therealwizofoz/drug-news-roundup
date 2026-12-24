@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-24",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": [
+   {"headline": "Spain's Guardia Civil and HSI dismantle a Dubai-run network over 2.5 tonnes of cocaine in two containers from Costa Rica",
+    "body": "Spanish investigators say about 2.5 tonnes of cocaine were found in two shipping containers that left Costa Rica's Moín port. Six people were detained: three Spaniards who allegedly ran the network from Dubai, one member in Colombia and two in Spain, with two more under investigation, five homes searched and about €1.3 million in assets seized. The Guardia Civil's UCO led the case with US Homeland Security Investigations, with Europol coordinating; the source does not give the seizure date.",
+    "url": "https://www.elheraldo.co/mundo/2026/12/21/incautan-en-espana-25-toneladas-de-cocaina-procedente-de-sudamerica-un-colombiano-fue-arrestado/",
+    "quantity": "~2.5 t cocaine",
+    "location": "Spain",
+    "arrests": "6 detained",
+    "source": "El Heraldo",
+    "seizures": [{"drug": "cocaine", "kg": 2500, "place": "Spain"}]}
+  ]},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": []}
+ ]
+}
