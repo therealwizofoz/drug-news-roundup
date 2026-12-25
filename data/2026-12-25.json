@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-25",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item.",
+ "sections": [
+  {"id": "federal", "name": "National / Federal (US)", "stories": []},
+  {"id": "local", "name": "Local US Arrests", "stories": []},
+  {"id": "south-america", "name": "South America", "stories": []},
+  {"id": "world", "name": "Rest of World", "stories": []},
+  {"id": "ongoing", "name": "Ongoing Stories with New Developments", "stories": [
+   {"headline": "US boat-strike campaign: two more killed in the Caribbean on 22 December, toll now at least 259",
+    "body": "Southern Command says it hit a vessel moving along established trafficking routes in the Caribbean on 22 December, killing two people, and released a short video of the strike. Stars and Stripes puts the campaign's total at no fewer than 259 dead since it began in September 2025. No drugs were recovered or weighed, and the report does not discuss the legal questions that have surrounded the strikes; earlier coverage noted lawsuits from survivors and victims' families.",
+    "url": "https://www.stripes.com/theaters/americas/2026-12-23/us-strike-drug-boat-kills-2-23842517.html",
+    "quantity": "2 killed",
+    "location": "Caribbean Sea",
+    "source": "Stars and Stripes"}
+  ]}
+ ]
+}

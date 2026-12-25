@@ -1,27 +1,27 @@
 {
- "date": "2026-12-24",
- "dateLabel": "Thursday, December 24, 2026",
+ "date": "2026-12-25",
+ "dateLabel": "Friday, December 25, 2026",
  "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item.",
  "siteUrl": "https://www.drugnewsroundup.com/",
  "storyCount": 1,
  "sectionCounts": [
   {
-   "id": "world",
-   "name": "Rest of World",
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
    "count": 1
   }
  ],
  "stories": [
   {
-   "section": "world",
-   "sectionName": "Rest of World",
-   "headline": "Spain's Guardia Civil and HSI dismantle a Dubai-run network over 2.5 tonnes of cocaine in two containers from Costa Rica",
-   "summary": "Spanish investigators say about 2.5 tonnes of cocaine were found in two shipping containers that left Costa Rica's Moín port.",
-   "location": "Spain",
-   "quantity": "~2.5 t cocaine",
-   "arrests": "6 detained",
-   "source": "El Heraldo",
-   "url": "https://www.elheraldo.co/mundo/2026/12/21/incautan-en-espana-25-toneladas-de-cocaina-procedente-de-sudamerica-un-colombiano-fue-arrestado/"
+   "section": "ongoing",
+   "sectionName": "Ongoing Stories with New Developments",
+   "headline": "US boat-strike campaign: two more killed in the Caribbean on 22 December, toll now at least 259",
+   "summary": "Southern Command says it hit a vessel moving along established trafficking routes in the Caribbean on 22 December, killing two people, and released a short video of the strike.",
+   "location": "Caribbean Sea",
+   "quantity": "2 killed",
+   "arrests": "",
+   "source": "Stars and Stripes",
+   "url": "https://www.stripes.com/theaters/americas/2026-12-23/us-strike-drug-boat-kills-2-23842517.html"
   }
  ]
 }
