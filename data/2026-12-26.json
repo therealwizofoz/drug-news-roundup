@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-26",
+ "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item.",
+ "sections": [
+  {
+   "id": "federal",
+   "name": "National / Federal (US)",
+   "stories": []
+  },
+  {
+   "id": "local",
+   "name": "Local US Arrests",
+   "stories": []
+  },
+  {
+   "id": "south-america",
+   "name": "South America",
+   "stories": [
+    {
+     "headline": "Ecuador and US counter-drug task force take about 2 tonnes of cocaine from a vessel 247 nautical miles off the Galápagos; 13 crew held",
+     "body": "Ecuador's Navy, police and military intelligence, coordinating with a US counter-drug task force, tracked a vessel after a 16 December intelligence alert and brought roughly 2,000 kg of cocaine in 47 brick-shaped bundles to the Salinas pier. Thirteen Ecuadorian crew members were detained. The interception happened around 16-22 December, with the exact date not given; authorities estimate a $90 million blow to the organization.",
+     "url": "https://www.extra.ec/noticia/ecuador/nncautacion-droga-galapagos-13-detenidos-afectacion-90-millones-dolares-171613_amp.html",
+     "quantity": "~2 t cocaine",
+     "location": "Galápagos waters, Ecuador",
+     "arrests": "13 detained",
+     "source": "Extra (Ecuador)",
+     "seizures": [
+      {
+       "drug": "cocaine",
+       "kg": 2000,
+       "place": "Ecuador"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "stories": []
+  },
+  {
+   "id": "ongoing",
+   "name": "Ongoing Stories with New Developments",
+   "stories": []
+  }
+ ]
+}
