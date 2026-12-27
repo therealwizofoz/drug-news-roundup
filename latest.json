@@ -1,27 +1,9 @@
 {
- "date": "2026-12-26",
- "dateLabel": "Saturday, December 26, 2026",
- "window": "Past 24 hours, with search-index lag. Coverage was thin: one new verifiable item.",
+ "date": "2026-12-27",
+ "dateLabel": "Sunday, December 27, 2026",
+ "window": "Past 24 hours, with search-index lag. Holiday-weekend coverage was thin: no new verifiable items beyond those already logged.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 1,
- "sectionCounts": [
-  {
-   "id": "south-america",
-   "name": "South America",
-   "count": 1
-  }
- ],
- "stories": [
-  {
-   "section": "south-america",
-   "sectionName": "South America",
-   "headline": "Ecuador and US counter-drug task force take about 2 tonnes of cocaine from a vessel 247 nautical miles off the Galápagos; 13 crew held",
-   "summary": "Ecuador's Navy, police and military intelligence, coordinating with a US counter-drug task force, tracked a vessel after a 16 December intelligence alert and brought roughly 2,000…",
-   "location": "Galápagos waters, Ecuador",
-   "quantity": "~2 t cocaine",
-   "arrests": "13 detained",
-   "source": "Extra (Ecuador)",
-   "url": "https://www.extra.ec/noticia/ecuador/nncautacion-droga-galapagos-13-detenidos-afectacion-90-millones-dolares-171613_amp.html"
-  }
- ]
+ "storyCount": 0,
+ "sectionCounts": [],
+ "stories": []
 }
