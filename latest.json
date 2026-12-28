@@ -1,9 +1,27 @@
 {
- "date": "2026-12-27",
- "dateLabel": "Sunday, December 27, 2026",
- "window": "Past 24 hours, with search-index lag. Holiday-weekend coverage was thin: no new verifiable items beyond those already logged.",
+ "date": "2026-12-28",
+ "dateLabel": "Monday, December 28, 2026",
+ "window": "Past 24 hours, with search-index lag. Holiday-period coverage was thin; one verified new item, with its incident date noted in the text.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 0,
- "sectionCounts": [],
- "stories": []
+ "storyCount": 1,
+ "sectionCounts": [
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "count": 1
+  }
+ ],
+ "stories": [
+  {
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Dominican forces take 1.3 tonnes of cocaine off Pedernales and detain 13, mostly Colombians",
+   "summary": "Dominican drug agency DNCD, with the navy, air force and army, intercepted suspicious vessels southwest of Cabo Rojo and recovered 1,319 packages of cocaine, a preliminary 1.3…",
+   "location": "Pedernales, Dominican Republic",
+   "quantity": "1.3 t cocaine",
+   "arrests": "13 detained",
+   "source": "El Heraldo (EFE)",
+   "url": "https://www.elheraldo.co/mundo/2026/12/24/siete-colombianos-figuran-entre-los-13-capturados-en-republica-dominicana-tras-decomiso-de-13-toneladas-de-cocaina/"
+  }
+ ]
 }
