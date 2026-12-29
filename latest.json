@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28",
- "dateLabel": "Monday, December 28, 2026",
- "window": "Past 24 hours, with search-index lag. Holiday-period coverage was thin; one verified new item, with its incident date noted in the text.",
+ "date": "2026-12-29",
+ "dateLabel": "Tuesday, December 29, 2026",
+ "window": "Past 24 hours, with search-index lag. Holiday-period coverage was thin; one verified new item, with its announcement date noted in the text.",
  "siteUrl": "https://www.drugnewsroundup.com/",
  "storyCount": 1,
  "sectionCounts": [
@@ -15,13 +15,13 @@
   {
    "section": "world",
    "sectionName": "Rest of World",
-   "headline": "Dominican forces take 1.3 tonnes of cocaine off Pedernales and detain 13, mostly Colombians",
-   "summary": "Dominican drug agency DNCD, with the navy, air force and army, intercepted suspicious vessels southwest of Cabo Rojo and recovered 1,319 packages of cocaine, a preliminary 1.3…",
-   "location": "Pedernales, Dominican Republic",
-   "quantity": "1.3 t cocaine",
-   "arrests": "13 detained",
-   "source": "El Heraldo (EFE)",
-   "url": "https://www.elheraldo.co/mundo/2026/12/24/siete-colombianos-figuran-entre-los-13-capturados-en-republica-dominicana-tras-decomiso-de-13-toneladas-de-cocaina/"
+   "headline": "Mexican navy recovers 1.2 tonnes of cocaine bundles floating in the Pacific off Chiapas",
+   "summary": "Mexico's navy, security ministry and attorney general's office announced on 26 December that air and sea patrols recovered about 40 bundles holding 1.2 tonnes of cocaine, drifting…",
+   "location": "Pacific off Chiapas, Mexico",
+   "quantity": "1.2 t cocaine",
+   "arrests": "",
+   "source": "CP24",
+   "url": "https://www.cp24.com/news/world/2026/12/26/mexico-seizes-12-tonnes-of-cocaine-in-pacific-waters/"
   }
  ]
 }
