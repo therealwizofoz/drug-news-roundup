@@ -1,7 +1,7 @@
 {
- "date": "2026-12-29",
- "dateLabel": "Tuesday, December 29, 2026",
- "window": "Past 24 hours, with search-index lag. Holiday-period coverage was thin; one verified new item, with its announcement date noted in the text.",
+ "date": "2026-12-30",
+ "dateLabel": "Wednesday, December 30, 2026",
+ "window": "Past 24 hours, with search-index lag. Holiday-period coverage was thin; one verified new item, with its original announcement date noted in the text.",
  "siteUrl": "https://www.drugnewsroundup.com/",
  "storyCount": 1,
  "sectionCounts": [
@@ -15,13 +15,13 @@
   {
    "section": "world",
    "sectionName": "Rest of World",
-   "headline": "Mexican navy recovers 1.2 tonnes of cocaine bundles floating in the Pacific off Chiapas",
-   "summary": "Mexico's navy, security ministry and attorney general's office announced on 26 December that air and sea patrols recovered about 40 bundles holding 1.2 tonnes of cocaine, drifting…",
-   "location": "Pacific off Chiapas, Mexico",
-   "quantity": "1.2 t cocaine",
-   "arrests": "",
-   "source": "CP24",
-   "url": "https://www.cp24.com/news/world/2026/12/26/mexico-seizes-12-tonnes-of-cocaine-in-pacific-waters/"
+   "headline": "New Zealand's Operation Stella: 781 kg of methamphetamine in a cosmetics container, the country's largest meth seizure, with four men held",
+   "summary": "New Zealand Police and Customs announced on 18 December that a container of cosmetic products shipped from Thailand and landed in late November held about 781 kg of…",
+   "location": "Auckland, New Zealand",
+   "quantity": "784 kg methamphetamine",
+   "arrests": "4 arrested",
+   "source": "New Zealand Police",
+   "url": "https://www.police.govt.nz/index.php/node/87492"
   }
  ]
 }
