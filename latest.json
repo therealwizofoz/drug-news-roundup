@@ -1,27 +1,9 @@
 {
- "date": "2026-12-30",
- "dateLabel": "Wednesday, December 30, 2026",
- "window": "Past 24 hours, with search-index lag. Holiday-period coverage was thin; one verified new item, with its original announcement date noted in the text.",
+ "date": "2026-12-31",
+ "dateLabel": "Thursday, December 31, 2026",
+ "window": "Past 24 hours, with search-index lag. Year-end coverage was thin and no new stories could be verified as unpublished; the most recent boat strike found in search was already reported on 22 December.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 1,
- "sectionCounts": [
-  {
-   "id": "world",
-   "name": "Rest of World",
-   "count": 1
-  }
- ],
- "stories": [
-  {
-   "section": "world",
-   "sectionName": "Rest of World",
-   "headline": "New Zealand's Operation Stella: 781 kg of methamphetamine in a cosmetics container, the country's largest meth seizure, with four men held",
-   "summary": "New Zealand Police and Customs announced on 18 December that a container of cosmetic products shipped from Thailand and landed in late November held about 781 kg of…",
-   "location": "Auckland, New Zealand",
-   "quantity": "784 kg methamphetamine",
-   "arrests": "4 arrested",
-   "source": "New Zealand Police",
-   "url": "https://www.police.govt.nz/index.php/node/87492"
-  }
- ]
+ "storyCount": 0,
+ "sectionCounts": [],
+ "stories": []
 }
