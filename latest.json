@@ -1,9 +1,27 @@
 {
- "date": "2026-12-31",
- "dateLabel": "Thursday, December 31, 2026",
- "window": "Past 24 hours, with search-index lag. Year-end coverage was thin and no new stories could be verified as unpublished; the most recent boat strike found in search was already reported on 22 December.",
+ "date": "2027-01-01",
+ "dateLabel": "Friday, January 1, 2027",
+ "window": "Past 24 hours, with search-index lag. New Year's Day coverage was thin; one new verified item, whose seizure date (13 December) is stated in the body.",
  "siteUrl": "https://www.drugnewsroundup.com/",
- "storyCount": 0,
- "sectionCounts": [],
- "stories": []
+ "storyCount": 1,
+ "sectionCounts": [
+  {
+   "id": "world",
+   "name": "Rest of World",
+   "count": 1
+  }
+ ],
+ "stories": [
+  {
+   "section": "world",
+   "sectionName": "Rest of World",
+   "headline": "Canadian border officers find 82 kg of cocaine in a car trunk at the Gordie Howe Bridge",
+   "summary": "On 13 December, Canada Border Services Agency officers at the Windsor-Detroit crossing found about 82 kg of suspected cocaine in the trunk of a vehicle arriving from the United…",
+   "location": "Windsor, Ontario, Canada",
+   "quantity": "82 kg cocaine",
+   "arrests": "1 charged",
+   "source": "CP24",
+   "url": "https://www.cp24.com/news/canada/2026/12/30/cbsa-officers-seize-large-quantity-of-cocaine-at-gordie-howe-bridge/"
+  }
+ ]
 }
